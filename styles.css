@@ -33,14 +33,42 @@ div.wrapper {
 
 /* DESKTOP Layout
 ------------------------------------*/
+body{
+    background-color: #646159;
+}
+
+.wrapper{
+    max-width: 1000px;
+    margin: 1.5rem auto;
+    padding: 0 0 2rem 0;
+}
+
+
 main {
     padding: .75em;
     border-radius: 1em;
     background-color: #c3c3c3;
     font-size: 140%;
     line-height: 1.4;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1rem;
 }
 
+ul{
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+
+.ivan img{
+    max-width: 100%;
+    gap: 1rem;
+}
 
 header {
     background-color: gainsboro;
@@ -110,7 +138,26 @@ nav a:hover {
 
 /* Tablet Media Query
 ------------------------------------*/
+@media (max-width: 799px){
 
+    body{
+        background-color: #1b1a18;
+    }
+
+    ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem; 
+    }
+
+    .ul:last-of-type {
+        grid-column: span 2;
+    }
+
+    main{
+        grid-template-columns: 1fr 1fr;
+    }
+}
 
 
 
@@ -122,8 +169,57 @@ nav a:hover {
 
 /* Phone Media Query
 ------------------------------------*/
+@media (max-width: 499px) {
+
+    body{
+        background-color: #c0a3b2;
+
+    }
+
+    div.wrapper {
+        margin: 0;
+        border-radius: 0;
+        padding: 0;
+    }
+   
+
+    header {
+        margin: 0;
+        border-radius: 0;
+    }
 
 
+    ul{
+        margin: 0;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid black;
+    }
+    main {
+        margin: 0;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        border-radius: 0;
+    }
+
+    .box{
+        border-radius: 2rem;
+        font-size: 160%;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        background-color: #646159;
+    
+    }
+
+    figure.ivan img {
+        border: 5px solid rgb(131, 238, 197);
+    }
+
+}
 
 
 
